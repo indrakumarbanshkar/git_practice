@@ -1,8 +1,8 @@
-ndra Kumar Basnhkar
+Idra Kumar Basnhkar
 wq
 :wq
 :x
 x
 
-:wq
 
+:wq
